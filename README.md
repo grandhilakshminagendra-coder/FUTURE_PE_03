@@ -1,5 +1,5 @@
 # Task 03: SEO Content Cluster & Strategy
-**Client:** Zenith Academy (Coaching Institute, Visakhapatnam)
+**Client:** Nova Learning Center (Coaching Institute, Visakhapatnam)
 
 ## 🎯 Objective
 To build a ranking-focused content system that establishes Zenith Academy as the leading authority for JEE/NEET preparation in the Visakhapatnam region.
