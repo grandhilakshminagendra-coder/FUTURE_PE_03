@@ -1,0 +1,5 @@
+Role: Senior SEO Content Strategist & Prompt Engineer.
+Task: Design a "Content Cluster" for a local coaching institute to rank for "Best IIT-JEE Coaching in Visakhapatnam."
+Framework: 1 Pillar Blog (Master Guide) + 3 Supporting Blogs (Sub-topics).
+Tone: Authoritative, Educational, and SEO-Focused.
+Constraint: Naturally integrate Visakhapatnam landmarks (MVP Colony, Gajuwaka) and student pain points.
