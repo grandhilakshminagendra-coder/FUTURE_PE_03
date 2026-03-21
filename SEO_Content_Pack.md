@@ -1,4 +1,4 @@
-# SEO Content Pack: Zenith Academy (Vizag)
+# SEO Content Pack: Nova Learning Center(Vizag)
 
 ## 📈 SEO Strategy Overview
 - **Core Topic:** Engineering & Medical Entrance Preparation.
